@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit File</title>
+    <script src="../edit/editFile.js" defer></script>
+    <link rel="stylesheet" href="../css/styleIndex.css">
+</head>
+<body>
+    <h1><em>Edit File Attributes</em></h1>
+    <section id="editForm">
+        <form id="fileEditForm" class = "edit_form">
+            <section class = "edit-field" data-attribute="document_name" >
+                <label>Document Name (without extension): 
+                    <em class = "current-value" id="currentDocumentName"></em>
+                </label>
+                <input type="text" class="input" placeholder="Enter new name">
+            </section>
+
+            <section class = "edit-field" data-attribute="category" >
+                <label>Category:
+                    <em class = "current-value" id="currentCategory"></em>
+                </label>
+                    <select class="input">
+                        <option value=""></option>
+                        <option value="no category">No Category</option>
+                        <option value="students">Students</option>
+                        <option value="masters">Masters</option>
+                        <option value="candidates">Candidate Students</option>
+                        <option value="sessions">Sessions</option>
+                    </select>
+            </section>
+
+            <section class = "edit-field" data-attribute="upload_date" >
+                <label>Upload Date:
+                    <em class = "current-value" id="currentUploadDate"></em>
+                </label>
+                <input type="date" class="input">
+            </section>
+
+            <section class = "edit-field" data-attribute="preview_count" >
+                <label>Preview Count:
+                    <em class = "current-value" id="currentPreviewCount"></em>
+                </label>
+                <input type="number" class="input" placeholder="Enter new count">
+            </section>
+
+            <section class = "edit-field" data-attribute="download_count">
+                <label>Download Count:
+                    <em class = "current-value"id="currentDownloadCount"></em>
+                </label>
+                <input type="number" class="input" placeholder="Enter new count">
+            </section>
+
+            <section class = "edit-field"  data-attribute="edit_count">
+                <label>Edit Count:
+                    <em class = "current-value"id="currentEditCount"></em>
+                </label>
+                <input type="number" class="input" placeholder="Enter new count">
+            </section>
+
+            <section class = "edit-field" data-attribute="description">
+                <label>Description:</label>
+                <em class = "current-value" id="currentDescription"></em>
+                <p></p>
+                <textarea class="input" rows="20" cols="80" placeholder="Enter new description"></textarea>
+            </section>
+
+            <button type="button" id="saveChanges">Save Changes</button>
+        </form>
+    </section>
+</body>
+</html>

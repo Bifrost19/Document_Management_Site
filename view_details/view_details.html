@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View File Details</title>
+    <link rel="stylesheet" href="../css/styleIndex.css">
+</head>
+<body>
+    <header>
+        <h1>View File Details</h1>
+        <div id="userPanel">
+            <span id="userInfo"></span>                
+        </div>  
+        <button id="logoutBtn" class="logoutBtn">Log Out</button> 
+    </header>
+    <nav id="sideNav">
+        <ul>
+            <li><a href="../upload_file/upload_file.html">Upload Document</a></li>
+            <li><a href="view_details.html">View File Details</a></li>
+            <li><a href="../accessible_files/accessible_files.html">Accessible Files</a></li>
+            <li hidden id="distrNavPanel"><a href="../distribute_categories/distribute_categories.html">Distribute Categories</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>Enter File Details</h2>
+        <form id="fileDetailsForm" method="POST" action="view_details.php" enctype="multipart/form-data">
+            <label for="referenceNumber">Reference Number:</label>
+            <input type="text" id="referenceNumber" name="referenceNumber" required>
+
+            <label for="accessCode">Access Code:</label>
+            <input type="text" id="accessCode" name="accessCode" required>
+
+            <button type="submit">Submit</button>
+        </form>
+        <div id="fileInfo"></div>
+    </main>
+    <script src="view_details.js"></script>
+    <script src="../utils/display_user_info.js"></script>
+    <script src="../utils/reveal_hidden_panel.js"></script>
+</body>
+</html>

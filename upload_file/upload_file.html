@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Management System</title>
+    <link rel="stylesheet" href="../css/styleIndex.css">
+</head>
+<body>
+    <header>
+        <h1>Upload File</h1>  
+        <section id="userPanel">
+            <em id="userInfo"></em>                
+        </section>  
+        <button id="logoutBtn" class="logoutBtn">Log Out</button> 
+    </header>
+    
+    <nav id="sideNav">
+        <ul>
+            <li><a href="../upload_file/upload_file.html">Upload Document</a></li>
+            <li><a href="../view_details/view_details.html">View File Details</a></li>
+            <li><a href="../accessible_files/accessible_files.html">Accessible Files</a></li>
+            <li hidden id="distrNavPanel"><a href="../distribute_categories/distribute_categories.html">Distribute Categories</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Upload a Document</h2>
+            <form id="uploadForm" method="POST" action="../upload_file/upload.php" enctype="multipart/form-data">
+                <label for="document">Select Document (PDF/ZIP):</label>
+                <input type="file" id="document" name="document" accept=".pdf,.zip" required>
+
+                <label for="category">Select Category:</label>
+                <select id="category" name="category">
+                    <option value="no category">No Category</option>
+                    <option value="students">Students</option>
+                    <option value="masters">Masters</option>
+                    <option value="candidates">Candidate Students</option>
+                    <option value="sessions">Sessions</option>
+                </select>
+
+                <button type="submit">Upload</button>
+            </form>
+        </section>
+
+        <section id="qrSection" style="display: none;">
+            <h2>Reference Number, Access Code and QR Code of reference number</h2>
+            <p>Reference Number: <em id="referenceNumber"></em></p>
+            <p>Access Code: <em id="accessCode"></em></p>
+            <section id="qrCodeContainer"></section>
+        </section>
+    </main>
+
+    <script src="../qrCode/jquery.min.js"></script>
+    <script src="../qrCode/qrcode.min.js"></script>
+
+    <script src="../qrCode/generate_qr_code.js"></script>
+    <script src="../utils/display_user_info.js"></script>
+    <script src="../upload_file/upload_file.js"></script>
+    <script src="../utils/reveal_hidden_panel.js"></script>
+</body>
+</html>

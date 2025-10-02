@@ -1,0 +1,353 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a2e;
+    color: #eaeaea;
+}
+
+header {
+    background-color: #0f3460;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+main {
+    margin: 40px auto 0;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form {
+    background-color: #10245c;
+    padding: 25px;
+    border: 1px solid #0f3460;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+    width: 400px;
+    margin-top: 20px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 10px;
+    color: #eaeaea;
+    font-weight: bold;
+}
+
+form input, form select, form button, form select {
+    display: block;
+    width: calc(100% - 20px);
+    margin: 10px auto;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #0f3460;
+    border-radius: 5px;
+    background-color: #1a1a2e;
+    color: #eaeaea;
+    box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.3);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input:focus, form select:focus, form button:focus {
+    border-color: #00aaff;
+    box-shadow: 0 0 10px rgba(0, 170, 255, 0.6);
+    outline: none;
+}
+
+form button {
+    background-color: #0f3460;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form button:hover {
+    background-color: #00aaff;
+    box-shadow: 0px 4px 10px rgba(0, 170, 255, 0.5);
+}
+
+.saveButton, .logoutBtn {
+    text-align: center;
+    margin-top: 10px;
+}
+
+p {
+    font-size: 18px;
+    color: #eaeaea;
+    margin: 10px 0;
+}
+
+#sideNav {
+    width: 10%;
+    position: fixed;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    background-color: #0f3460;
+    border: 1px solid #16213e;
+    border-radius: 8px 0 0 8px;
+    box-shadow: -4px 4px 10px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+#sideNav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#sideNav ul li {
+    text-align: center;
+    border-bottom: 1px solid #16213e;
+}
+
+#sideNav ul li a {
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#sideNav ul li a:hover {
+    background-color: #1a1a2e;
+    color: #00aaff;
+}
+
+.edit_form {
+    display: block; 
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+}
+
+.edit_form input, .edit_form button {
+    margin-top: 10px;
+    width: 80%;
+}
+
+.edit_form select {
+    margin-top: 10px;
+    width: 85%;
+}
+
+.logoutBtn {
+    background-color: #0f3460;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 50px;
+    border: 2px solid white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.logoutBtn:hover {
+    background-color: #00aaff;
+}
+
+.table-container {
+    width: 85%;
+    margin: 40px auto;
+    padding: 20px; 
+    background: #1a1a2e;
+    border-radius: 15px; 
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5); 
+    border: 1px solid #0f3460;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 10px; 
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.1); 
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+thead {
+    background: #0f3460;
+    color: white;
+}
+
+th {
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 16px;
+}
+
+td {
+    text-align: center;
+    padding: 10px 15px;
+    color: #eaeaea;
+    font-size: 16px;
+}
+
+tbody tr {
+    background: rgba(255, 255, 255, 0.00);
+    transition: background 0.3s ease;
+}
+
+tbody tr:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.actions {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button.action-btn {
+    padding: 8px 12px;
+    font-size: 14px;
+    color: white;
+    background: #00aaff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button.action-btn:hover {
+    background: #0f3460;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+textarea{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#qrSection {
+    display: none;
+    margin: auto;
+    padding: 20px; 
+    width: 50%;
+    text-align: center;
+    background-color: #0f3460; 
+    border: 1px solid #ccc; 
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#qrCodeContainer img {
+    display: block;
+    margin: auto;
+    max-width: 100%;
+    height: auto;
+}
+
+#distributePanel {
+    background-color: #10245c;
+    border: 1px solid #0f3460;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    position: fixed;
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #eaeaea;
+    z-index: 1000;
+}
+
+#distributePanel[hidden] {
+    display: none;
+}
+
+#distributePanel h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #eaeaea;
+}
+
+#closeDistributePanel {
+    background-color: #ff6b6b;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+#closeDistributePanel:hover {
+    background-color: #e63946;
+}
+
+
+#userList {
+    background-color: #1a1a2e; 
+    border: 1px solid #0f3460; 
+    border-radius: 8px;
+    width: 100%;
+    max-height: 200px;
+    overflow-y: auto; 
+    margin-bottom: 20px;
+    padding: 10px;
+    color: #eaeaea; 
+}
+
+#saveAccessChanges {
+    background-color: #00aaff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    padding: 10px 20px;
+    cursor: pointer;
+    box-shadow: 0px 4px 10px rgba(0, 170, 255, 0.5);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#saveAccessChanges:hover {
+    background-color: #0f3460;
+    transform: scale(1.05);
+}
+
+#saveAccessChanges:active {
+    background-color: #003f7f;
+    transform: scale(1);
+}

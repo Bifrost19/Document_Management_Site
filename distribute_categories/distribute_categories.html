@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distribute Categories</title>
+    <link rel="stylesheet" href="../css/styleIndex.css">
+</head>
+<body>
+    <header>
+        <h1>Distribute Categories</h1>
+        <section id="userPanel">
+            <em id="userInfo"></em>                
+        </section>  
+        <button id="logoutBtn" class="logoutBtn">Log Out</button> 
+    </header>
+    <nav id="sideNav">
+        <ul>
+            <li><a href="../upload_file/upload_file.html">Upload Document</a></li>
+            <li><a href="../view_details/view_details.html">View File Details</a></li>
+            <li><a href="../accessible_files/accessible_files.html">Accessible Files</a></li>
+            <li><a href="../distribute_categories/distribute_categories.html">Distribute Categories</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>Active category requests</h2>
+        <table id="fileList">
+            <thead>
+                <tr>
+                    <th>User name</th>
+                    <th> Desired category</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+    </main>
+    <script src="../distribute_categories/distribute_categories.js"></script>
+    <script src="../utils/display_user_info.js"></script>
+</body>
+</html>
